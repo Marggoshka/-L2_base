@@ -1,0 +1,4 @@
+function findMissing(list) {
+  const step = (list[list.length-1] - list[0]) / list.length;
+  return list.find((num, i) => num + step !== list[i+1]) + step;
+}
